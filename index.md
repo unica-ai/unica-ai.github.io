@@ -29,11 +29,12 @@
 - Thu., Nov. 12: Knowledge and reasoning: logical languages
 - Thu., Nov. 19: Machine Learning
 - Tue., Nov. 24: Machine Learning
-- Thu., Nov. 26: Knowledge and reasoning under uncertainty: probabilistic models
+- Thu., Nov. 26: Knowledge and reasoning: logical languages
 - Tue., Dec. 1st: Machine Learning
-- Thu., Dec. 3: Bayesian networks
+- Thu., Dec. 3: Knowledge and reasoning under uncertainty: probabilistic models
 - Thu., Dec. 10: Bayesian networks
 - Tue., Dec. 15: Machine Learning
+- Thu., Dec. 17: Bayesian networks
 - Tue., Dec. 22: Machine Learning
 
 ## Lecture slides
