@@ -45,7 +45,7 @@
 
 1. [Search problems](https://github.com/unica-ai/unica-ai.github.io/blob/main/slides/Search%20Problems.pdf?raw=1)
 2. [Knowledge and reasoning: logical languages](https://github.com/unica-ai/unica-ai.github.io/blob/main/slides/Knowledge%20and%20Reasoning_Logical%20Languages.pdf?raw=1) (**updated on Dec. 21**)
-3. [Knowledge and reasoning under unertainty: probabilistic models (Bayesian networks)](https://github.com/unica-ai/unica-ai.github.io/blob/main/slides/Uncertain%20Knowledge%20and%20Reasoning_Bayesian%20Networks.pdf?raw=1) (**updated on Dec. 9**)
+3. [Knowledge and reasoning under unertainty: probabilistic models (Bayesian networks)](https://github.com/unica-ai/unica-ai.github.io/blob/main/slides/Uncertain%20Knowledge%20and%20Reasoning_Bayesian%20Networks.pdf?raw=1) (**updated on Dec. 16**)
 
 **Part II** – Machine Learning (A. Demontis)
 
