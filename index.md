@@ -59,7 +59,7 @@
 
 1. [Search problems](https://github.com/unica-ai/unica-ai.github.io/blob/main/exercises/AI_Exercises_Search_problems.pdf?raw=1)
 2. [Knowledge and reasoning: logical languages](https://github.com/unica-ai/unica-ai.github.io/blob/main/exercises/AI_Exercises_Logical_languages?raw=1)
-3. [Bayesian networks](https://github.com/unica-ai/unica-ai.github.io/blob/main/exercises/AI_Exercises_Bayesian networks.pdf?raw=1)
+3. [Bayesian networks](https://github.com/unica-ai/unica-ai.github.io/blob/main/exercises/AI_Exercises_Bayesian_networks.pdf?raw=1)
 4. [Machine learning - decision trees - ID3](https://github.com/unica-ai/unica-ai.github.io/blob/main/exercises/ML_Exercises_decision_trees_id3.pdf?raw=1)
 5. [Machine learning - full program](https://github.com/unica-ai/unica-ai.github.io/blob/main/exercises/AI_Exercises_Machine_Learning.pdf?raw=1)
 
