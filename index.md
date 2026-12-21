@@ -35,7 +35,7 @@
 - Thu., Dec. 10: Uncertain knowledge and reasoning: Bayesian networks
 - Tue., Dec. 15: Machine Learning
 - Thu., Dec. 17: Uncertain knowledge and reasoning: Bayesian networks
-- Tue., Dec. 22: Machine Learning
+- Tue., Dec. 18: Machine Learning
 
 ## Lecture slides
 
@@ -44,7 +44,7 @@
 **Part I** – Problem-solving, Knowledge and Reasoning (G. Fumera)
 
 1. [Search problems](https://github.com/unica-ai/unica-ai.github.io/blob/main/slides/Search%20Problems.pdf?raw=1)
-2. [Knowledge and reasoning: logical languages](https://github.com/unica-ai/unica-ai.github.io/blob/main/slides/Knowledge%20and%20Reasoning_Logical%20Languages.pdf?raw=1) (**updated on Nov. 26**)
+2. [Knowledge and reasoning: logical languages](https://github.com/unica-ai/unica-ai.github.io/blob/main/slides/Knowledge%20and%20Reasoning_Logical%20Languages.pdf?raw=1) (**updated on Dec. 21**)
 3. [Knowledge and reasoning under unertainty: probabilistic models (Bayesian networks)](https://github.com/unica-ai/unica-ai.github.io/blob/main/slides/Uncertain%20Knowledge%20and%20Reasoning_Bayesian%20Networks.pdf?raw=1) (**updated on Dec. 9**)
 
 **Part II** – Machine Learning (A. Demontis)
@@ -59,7 +59,7 @@
 
 1. [Search problems](https://github.com/unica-ai/unica-ai.github.io/blob/main/exercises/AI_Exercises_Search_problems.pdf?raw=1)
 2. [Knowledge and reasoning: logical languages](https://github.com/unica-ai/unica-ai.github.io/blob/main/exercises/AI_Exercises_Logical_languages?raw=1)
-3. Bayesian networks (available soon)
+3. [Bayesian networks](https://github.com/unica-ai/unica-ai.github.io/blob/main/exercises/AI_Exercises_Bayesian networks.pdf?raw=1)
 4. [Machine learning - decision trees - ID3](https://github.com/unica-ai/unica-ai.github.io/blob/main/exercises/ML_Exercises_decision_trees_id3.pdf?raw=1)
 5. [Machine learning - full program](https://github.com/unica-ai/unica-ai.github.io/blob/main/exercises/AI_Exercises_Machine_Learning.pdf?raw=1)
 
