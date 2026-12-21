@@ -52,12 +52,14 @@
 1. [Introduction to Machine learning](https://github.com/unica-ai/unica-ai.github.io/blob/main/slides/ML_01_introduction.pdf?raw=1)
 2. [Decision trees](https://github.com/unica-ai/unica-ai.github.io/blob/main/slides/ML_02_decision_trees.pdf?raw=1)
 3. [Performance evaluation](https://github.com/unica-ai/unica-ai.github.io/blob/main/slides/ML_03_performance_evaluation.pdf?raw=1)
-4. Neural networks (slides available soon) 
-5. Ensemble methods (slides available soon)
+4. [Neural Network](https://github.com/unica-ai/unica-ai.github.io/blob/main/slides/ML_04_neural_network.pdf?raw=1)
+5. [Ensemble methods](https://github.com/unica-ai/unica-ai.github.io/blob/main/slides/ML_03_Ensembles.pdf?raw=1)
    
 ## Exercises
 
 1. [Search problems](https://github.com/unica-ai/unica-ai.github.io/blob/main/exercises/AI_Exercises_Search_problems.pdf?raw=1)
 2. [Knowledge and reasoning: logical languages](https://github.com/unica-ai/unica-ai.github.io/blob/main/exercises/AI_Exercises_Logical_languages?raw=1)
 3. Bayesian networks (available soon)
-4. [Machine learning - decision trees](https://github.com/unica-ai/unica-ai.github.io/blob/main/exercises/ML_Exercises_decision_trees_id3.pdf?raw=1)
+4. [Machine learning - decision trees - ID3](https://github.com/unica-ai/unica-ai.github.io/blob/main/exercises/ML_Exercises_decision_trees_id3.pdf?raw=1)
+5. [Machine learning - full program](https://github.com/unica-ai/unica-ai.github.io/blob/main/exercises/AI_Exercises_Machine_Learning?raw=1)
+
