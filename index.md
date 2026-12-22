@@ -63,3 +63,5 @@
 4. [Machine learning - decision trees - ID3](https://github.com/unica-ai/unica-ai.github.io/blob/main/exercises/ML_Exercises_decision_trees_id3.pdf?raw=1)
 5. [Machine learning - full program](https://github.com/unica-ai/unica-ai.github.io/blob/main/exercises/AI_Exercises_Machine_Learning.pdf?raw=1)
 
+## Projects
+Guidelines on [projects](https://github.com/unica-ai/unica-ai.github.io/blob/main/slides/Projects.pdf?raw=1), including examples of possible project topics
